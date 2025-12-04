@@ -1,0 +1,1 @@
+print("Hi there! This is Day X of Advent of Code 2025.")
